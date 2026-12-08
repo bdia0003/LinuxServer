@@ -13,4 +13,9 @@ Running steps:
 ```
 sudo clean-shutdown
 ```
-
+## VueTorrent
+A WebUI for QBitTorrent.
+Place the folder in the following directory:
+```
+/opt/vuetorrent
+```
