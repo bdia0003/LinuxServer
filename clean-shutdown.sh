@@ -2,22 +2,17 @@
 # Gracefully qBittorrent, then power off.
 # Usage: sudo ./clean-shutdown.sh
 
-if [ "$EUID" -ne 0 ]; then
-    echo "Please run with sudo: sudo $0"
-    exit 1
-fi
-
 echo "Asking qBittorrent to close..."
 if pgrep -x qbittorrent > /dev/null; then
     pkill -TERM -x qbittorrent
 
     # Wait up to 60 seconds for it to exit on its own
-    for i in $(seq 1 60); do
+    for i in $(seq 1 30); do
         if ! pgrep -x qbittorrent > /dev/null; then
             echo "qBittorrent closed cleanly."
             break
         fi
-        sleep 1
+        sleep 2
     done
 
     # If it's still running, don't force-kill (risks losing resume data)
@@ -32,4 +27,3 @@ fi
 
 sync
 echo "Shutting down now..."
-shutdown now
