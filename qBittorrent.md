@@ -37,6 +37,10 @@ https://github.com/qbittorrent/qBittorrent/wiki/Running-qBittorrent-without-X-se
 ```
 # VueTorrent
 A WebUI for QBitTorrent.
+Download release
+```
+https://github.com/VueTorrent/VueTorrent
+```
 Place the folder in the following directory:
 ```
 /opt/vuetorrent
