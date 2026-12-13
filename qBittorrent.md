@@ -35,6 +35,18 @@ http://localhost:8080
 ```
 https://github.com/qbittorrent/qBittorrent/wiki/Running-qBittorrent-without-X-server-(WebUI-only,-systemd-service-set-up,-Ubuntu-15.04-or-newer)
 ```
+# Plugins
+These are required to have searchable torrents within qBittorrent.
+Download the contents of this repo
+```
+https://github.com/qbittorrent/search-plugins
+```
+We are interested in the contents within ```nova3/engines```. Jackett is not required.
+Copy those contents to this directory
+```
+~/.local/share/qBittorrent/nova3/engines/
+```
+
 # VueTorrent
 A WebUI for QBitTorrent.
 Download release
