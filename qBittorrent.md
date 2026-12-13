@@ -46,6 +46,7 @@ Copy those contents to this directory
 ```
 ~/.local/share/qBittorrent/nova3/engines/
 ```
+Restart qBittorrent for added plugins to take effect.
 
 # VueTorrent
 A WebUI for QBitTorrent.
