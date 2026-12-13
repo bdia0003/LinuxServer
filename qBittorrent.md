@@ -19,9 +19,21 @@ Start qBittorrent
 ```
 qBittorrent
 ```
+Controlling the service
+- Start the service: ```sudo systemctl start qbittorrent```
+- Check service status: ```systemctl status qbittorrent```
+- Stop the service: ```sudo systemctl stop qbittorrent```
+- Enable it to start up on boot: ```sudo systemctl enable qbittorrent```
+- To disable: ```sudo systemctl disable qbittorrent```. It simply disables automatic startup of the qBittorrent service.
 
 # Web UI
 Open web UI on the server
 ```
 http://localhost:8080
+```
+# VueTorrent
+A WebUI for QBitTorrent.
+Place the folder in the following directory:
+```
+/opt/vuetorrent
 ```
