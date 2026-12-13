@@ -31,6 +31,10 @@ Open web UI on the server
 ```
 http://localhost:8080
 ```
+# Official qBittorrent-nox Documentation
+```
+https://github.com/qbittorrent/qBittorrent/wiki/Running-qBittorrent-without-X-server-(WebUI-only,-systemd-service-set-up,-Ubuntu-15.04-or-newer)
+```
 # VueTorrent
 A WebUI for QBitTorrent.
 Place the folder in the following directory:
