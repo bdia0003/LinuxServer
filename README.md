@@ -40,9 +40,6 @@ This should not require a password if the above was done
 ```
 sudo clean-shutdown
 ```
-## VueTorrent
-A WebUI for QBitTorrent.
-Place the folder in the following directory:
 ```
 /opt/vuetorrent
 ```
